@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Amit Kirana Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <header class="top-bar">
+    <h1>🛒 Amit Kirana Store</h1>
+    <div class="cart-icon">Cart: <span id="cartCount">0</span></div>
+  </header>
+
+  <!-- PRODUCTS -->
+  <section class="products">
+    <div class="product-card" data-name="Rice" data-price="50">
+      <h3>Rice</h3>
+      <p>₹50 / kg</p>
+      <div class="qty">
+        <button class="minus">-</button>
+        <span class="qty-num">0</span>
+        <button class="plus">+</button>
+      </div>
+    </div>
+
+    <div class="product-card" data-name="Sugar" data-price="40">
+      <h3>Sugar</h3>
+      <p>₹40 / kg</p>
+      <div class="qty">
+        <button class="minus">-</button>
+        <span class="qty-num">0</span>
+        <button class="plus">+</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CUSTOMER DETAILS -->
+  <section class="customer-details">
+    <h2>📝 Your Details</h2>
+    <input type="text" id="userName" placeholder="Name">
+    <input type="text" id="userMobile" placeholder="Mobile Number">
+    <textarea id="userAddress" placeholder="Address"></textarea>
+    <div class="payment">
+      <input type="radio" name="payment" value="COD" checked> Cash on Delivery
+      <input type="radio" name="payment" value="UPI"> UPI
+    </div>
+  </section>
+
+  <!-- BOTTOM BAR -->
+  <footer class="bottom-bar">
+    <span id="cartTotal">🛒 0 Items | ₹0</span>
+    <button id="orderBtn" class="order-btn">PLACE ORDER</button>
+  </footer>
+<!-- Firebase SDK -->
+<script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore-compat.js"></script>
+
+<!-- Your JS -->
+<script src="script.js"></script>
+</body>
+</html>
